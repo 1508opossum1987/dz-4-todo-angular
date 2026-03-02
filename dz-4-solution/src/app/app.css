@@ -1,0 +1,62 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+nav ul,
+nav ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding: 1cm 20px 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+}
+
+footer {
+  padding: 0 20px 1cm;
+  text-align: center;
+}
+
+
+main,
+main div,
+main section,
+main article,
+main form,
+main input,
+main button,
+main ul,
+main ol,
+main li,
+main h1, 
+main h2, 
+main h3, 
+main h4, 
+main h5, 
+main h6,
+main p,
+main span {
+  box-sizing: border-box;
+}

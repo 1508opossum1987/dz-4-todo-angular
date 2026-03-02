@@ -1,0 +1,13 @@
+<div>
+    @if (!isEditing()) {
+    <input type="checkbox" [checked]="todo().completed" (change)="todoService.toggleTodo(todo().id)" />
+    <span>{{todo().title}}</span>
+    <button (click)="startEdit()">Edit</button>
+    <button (click)="todoService.deleteTodo(todo().id)">Delete</button>
+    }
+    @else {
+    <input [(ngModel)]="editValue" (keyup.enter)="saveEdit()" />
+    <button (click)="saveEdit()">Save</button>
+    <button (click)="cancelEdit()">Cancel</button>
+    }
+</div>

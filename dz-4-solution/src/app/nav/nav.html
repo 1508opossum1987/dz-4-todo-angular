@@ -1,0 +1,12 @@
+<nav>
+    <ul>
+        @for(link of links; track link)
+        {
+            <li routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">
+                <a [routerLink]="link.href">
+                    {{link.title}}
+                </a>
+            </li>
+        }
+    </ul>
+</nav>
